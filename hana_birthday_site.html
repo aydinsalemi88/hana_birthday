@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تولد یه دختر کوچولو ✨</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Tahoma,sans-serif;color:#fff;text-align:center;background:linear-gradient(180deg,#080d25,#151b3d,#24172f);overflow-x:hidden}
+section{min-height:100vh;padding:45px 20px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+h1{color:#ffc9e4;text-shadow:0 0 15px #ff8ecb}h2{color:#b9d7ff}p{line-height:2.2;font-size:16px}
+button{background:linear-gradient(135deg,#ff9dce,#b9c8ff);border:0;border-radius:30px;padding:14px 25px;margin:12px;color:#251532;font-size:16px;cursor:pointer;box-shadow:0 0 20px #b7aaff44}
+.card{background:#ffffff12;border:1px solid #ffffff25;border-radius:25px;padding:25px;max-width:700px;width:100%;backdrop-filter:blur(8px)}
+img{width:100%;max-width:350px;border-radius:20px;margin:12px;box-shadow:0 0 20px #ffbde544}
+.gallery{display:flex;flex-wrap:wrap;justify-content:center}.hidden{display:none}.letter{white-space:pre-line;color:#ffe2f2}
+.star{position:fixed;top:-20px;animation:fall linear infinite;pointer-events:none}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+.heart{position:fixed;bottom:-30px;animation:rise 8s linear infinite;pointer-events:none}
+@keyframes rise{to{transform:translateY(-110vh);opacity:0}}
+#envelope{font-size:90px;animation:float 3s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-15px)}}
+</style>
+</head>
+<body>
+<audio id="music" autoplay loop>
+ <source src="https://pixabay.com/music/modern-classical-winter-dew-248068/" type="audio/mpeg">
+</audio>
+<section id="start">
+ <div id="envelope">💌</div><h1>یه سورپرایز برای کوچولو</h1>
+ <p>یه دنیای کوچیک برای یه دختر خیلی خاص...</p>
+ <button onclick="openSite()">باز کن کوچولو ✨</button>
+</section>
+<section id="welcome" class="hidden"><div class="card">
+ <h1>تولد یه دختر کوچولو 🎂</h1><h2>دنیای کوچولو 🌙</h2>
+ <p>امروز یه روز معمولی نیست...</p><p>امروز روز به دنیا اومدن یه آدم خیلی دوست‌داشتنیه 💕</p>
+ <button onclick="show('gallery')">بریم سورپرایز بعدی 🌟</button>
+</div></section>
+<section id="gallery" class="hidden">
+ <h1>قاب‌های کوچولوی من 🖼️</h1><div class="gallery">
+ <img src="https://i.ibb.co/LdBKnFBZ/IMG-20260412-223032-495.jpg" alt="عکس هانا">
+ <img src="https://i.ibb.co/pjkvdKnW/IMG-20260913-081116-478.jpg" alt="عکس هانا">
+ <img src="https://i.ibb.co/27PWpv54/IMG-20260913-081105-621.jpg" alt="عکس هانا">
+ <img src="https://i.ibb.co/0R5qw6Hp/IMG-20261129-223144-643.jpg" alt="عکس هانا">
+ </div><button onclick="show('likes')">بعدی 🫧</button>
+</section>
+<section id="likes" class="hidden"><div class="card">
+ <h1>چیزای مورد علاقه کوچولو 🌸</h1><p style="font-size:40px">🐈‍⬛ 🩵🌹 🌷</p>
+ <p>یه گربه کوچولو، یه رز آبی و یه لیلی صورتی...</p><p>به قشنگی خودت، توی یه شب زمستونی ✨</p>
+ <p style="font-size:30px">🌚✨🌟🐸🐒🦎🐚🦦🦑🦢💕🫧🥲🤓🖕</p>
+ <button onclick="show('letter')">نامه مخصوص تو 💌</button>
+</div></section>
+<section id="letter" class="hidden"><div class="card">
+ <h1>برای هانا، کوچولوی من 🫀</h1><p class="letter">
+هانا ، کوچولوی من ، ماهی من، جوجوی من، ماه من، نینی من، دختر من، بچه من، گربه من، پا کوچولوی من، دینگلی، اگوری پگوری مغز فندگی من، هیولای من، خوابالوی من، قشنگم خوشگلم نازم قلبم نفسم عمرم زندگیم یکی یدونم کسکم جیگرم همه چیزو گوزلیم بالام جیاریم هرنمنم
+
+خیلی خیلی خیلی خیلی دوست دارممم بمونی براممممم
+
+تو سن جدیدت اونقد خوشحال باشی که وقت نکنی ناراحت باشی
+
+ایشالا تولد هاتو کنارت جشن بگیریم و برات کلی کادو بخرم کنارت باشم
+
+تولدت کلی کلی کلی مبارککککککککککککککککککککککک✨🫀🦦🥲🌚🥳🤓⭐🌟🐒🐣🐸🦎🐙🐟🐠
+ </p><button onclick="show('gift')">یه سورپرایز دیگه 🎁</button>
+</div></section>
+<section id="gift" class="hidden"><div class="card">
+ <h1>تولدت مبارک کوچولو 🎂</h1><p>امیدوارم امسال پر از خنده و اتفاقای قشنگ باشه 💕</p>
+ <p>یه عالمه ستاره برای ماه کوچولوی من ⭐</p><div style="font-size:60px">🎂🎁🌷🫧🐈‍⬛💗</div>
+ <h2>دوستت دارم هانا ✨</h2><button onclick="show('start')">از اول ببین 💌</button>
+</div></section>
+<script>
+function openSite(){document.getElementById('start').classList.add('hidden');show('welcome');let music=document.getElementById('music');music.volume=.35;music.play().catch(()=>{});}
+function show(id){document.querySelectorAll('section').forEach(s=>s.classList.add('hidden'));document.getElementById(id).classList.remove('hidden');}
+for(let i=0;i<35;i++){let star=document.createElement('div');star.className='star';star.innerHTML=['✨','⭐','❄️'][Math.floor(Math.random()*3)];star.style.left=Math.random()*100+'vw';star.style.animationDuration=(5+Math.random()*10)+'s';star.style.fontSize=(10+Math.random()*20)+'px';document.body.appendChild(star);}
+for(let i=0;i<15;i++){let heart=document.createElement('div');heart.className='heart';heart.innerHTML=['💕','🫧','✨'][Math.floor(Math.random()*3)];heart.style.left=Math.random()*100+'vw';heart.style.animationDuration=(6+Math.random()*7)+'s';document.body.appendChild(heart);}
+</script>
+</body>
+</html>
